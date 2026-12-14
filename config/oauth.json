@@ -1,0 +1,4 @@
+{
+  "sessionTtlSeconds": 300,
+  "strictExpiry": true
+}
